@@ -1,7 +1,7 @@
 let fullOp = ``;
 let res = 0;
 let isResult = false; 
-const operatorRegex = /[+\-x/^]/;
+const operatorRegex = /[+\-x\/^]/;
 
 function handleClick(number) {
 

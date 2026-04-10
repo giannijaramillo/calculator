@@ -10,7 +10,7 @@ body {
     justify-content: center;
     align-items: center;
     height: 100vh;
-    background-color: #f4f4f9;
+    background-color: #004381;
 }
 
 .main-container {
@@ -137,4 +137,15 @@ body {
 
 .clear-history-btn:hover {
     background-color: #c0392b;
+}
+
+.btn-container-last {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.btn-container-last .btn {
+    flex: 1;
+    border-radius: 10px;
 }
